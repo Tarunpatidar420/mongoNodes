@@ -1,0 +1,17 @@
+h1{
+    margin:10px 1px 1px 150px;
+}
+.chat{
+    background-color:rgba(4, 134, 149, 0.262);
+    display: inline-block;
+    margin: 10px;
+    box-shadow: 4px 4px 6px black;
+    padding: 10px;
+    
+}
+.msg{
+    background-color: aqua;
+    padding: 20px;
+    box-shadow: 3px 3px 5px black;
+    border-radius: 24px;
+}
